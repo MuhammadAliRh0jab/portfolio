@@ -28,7 +28,7 @@ export default function Home() {
         <motion.div 
         initial={{opacity: 0,}}
         whileInView={{opacity: 1, x: [-100, 50, 0]}}
-        transition={{duration: 0.5, ease:easeOut}}
+        transition={{duration: 0.8, ease:easeOut}}
         viewport={{once: false, amount:0.3}}
         className="w-72 md:w-1/2 space-y-6 ml-25"
         >
@@ -45,7 +45,7 @@ export default function Home() {
           <motion.div 
           initial={{opacity:0}}
           whileInView={{opacity:1, y:[100,-10, 0]}}
-          transition={{duration:0.5, ease:easeIn}}
+          transition={{duration:0.8, ease:easeIn}}
           viewport={{once:false, amount:0.3}}
           className="pt-4">
             <button className="px-8 py-3 bg-black text-white font-semibold rounded-full hover:bg-gray-800 transition shadow-lg shadow-black-10">
@@ -56,7 +56,7 @@ export default function Home() {
         <motion.div 
         initial={{opacity:0}}
         whileInView={{opacity:1, x:[100, -50, 0]}}
-        transition={{duration:0.5, ease:easeIn}}
+        transition={{duration:0.8, ease:easeIn}}
         viewport={{once: false, amount:0.3}}
         className="w-full md:w-1/2 flex justify-center mb-12 md:mb-0 md:pl-40"
         >
